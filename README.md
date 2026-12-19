@@ -9,7 +9,7 @@
 ![Dashboard](https://img.shields.io/badge/dashboard-HTML%20%2F%20CSS%20%2F%20JS-0a86ad)
 ![Team](https://img.shields.io/badge/team-Binary%20Brains-0a86ad)
 
-🌐 **Live website:** `https://<your-username>.github.io/<repo-name>/` *(see [Hosting the website](#-hosting-the-website))*
+🌐 **Live website:** https://aghaahmad722-sudo.github.io/Clear-Drop-Website/ 
 
 ---
 
